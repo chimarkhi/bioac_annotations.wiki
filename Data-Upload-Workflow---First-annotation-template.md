@@ -40,15 +40,16 @@ An annotation file name must start with `annotation` (eg. `annotation_rec123_20j
 A single file can contain information about multiple media files and should have the following keys/columns:
 | Column Name              |Mandatory| Description |
 |--------------------------|---------|-------------|
-| `media_file`             | Yes 	 | __unique name__ of the media file |
-| `Begin Time (s)`         | Yes	 | Start time of selection in seconds |
-| `End Time (s)`           | Yes	 | End time of selection in seconds |
-| `LowFreq (kHz)`          | No		 | Lower frequency bound of selection |
-| `HighFreq (kHz)`         | No		 | Upper frequency bound |
-| `Common Name`            | Yes 	 | List of identified species common name separated with `|`  |
-| `Notes`                  | Yes	 | Elaborate free text notes on species, behavior, call type, etc.|
+| `media_file`             | Yes  | __unique name__ of the media file |
+| `Begin Time (s)`         | Yes  | Start time of selection in seconds |
+| `End Time (s)`           | Yes  | End time of selection in seconds |
+| `LowFreq (kHz)`          | No	  | Lower frequency bound of selection |
+| `HighFreq (kHz)`         | No	  | Upper frequency bound |
+| `Common Name`            | Yes  | List of identified species common names separated with `\|`  |
+| `Species ID`             | No   | List of identified species scientific names separated with `\|`  |
+| `Notes`                  | Yes  | Elaborate free text notes on species, behavior, call type, etc.|
 
-# Data upload web-page
+# Data upload web-page (TBU)
 Below is a tentative wireframe of the data-upload page, containing the above described 3 upload options. On hitting the submit button, the page will analyse the attached `annotation` and `meta` files to flag any inconsistencies with the prescribed data model if __Type A__ upload option is chosen by the contributor.
 
 
