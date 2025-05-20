@@ -2,6 +2,6 @@ This wiki details out the workflow for centralising acoustic recordings of the i
 
 
 * [Prior Art](https://github.com/chimarkhi/bioac_annotations/blob/main/bioac_annotation_guidelines.md)
-* [Recommended template for metadata and annotations] (https://github.com/chimarkhi/bioac_annotations/blob/main/bioac_annotation_guidelines.md#recommended-annotation-best-practices)
+* [Recommended template for metadata and annotations](https://github.com/chimarkhi/bioac_annotations/blob/main/bioac_annotation_guidelines.md#recommended-annotation-best-practices)
 * Data upload workflow + first annotation template 
 * Continued labeling and curation (TBD)
