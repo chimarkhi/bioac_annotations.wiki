@@ -14,9 +14,38 @@ Data owners are allowed to choose from the following options while uploading the
 An owner can choose any combination of the above options to categorize their media during the upload process. Data engineering pipeline integrating LLM apis will be used to restructure `Type B` and `Type C`  annotations to IEN's data model. For the uploaded data to be useful `Type A` uploads are preferred, so the group will create training docs and videos to educate the contributors. 
 
 # IEN Annotation Standard
-Primary and metadata information of the media is suggested to be split into two different kind of files:
+Primary and metadata information of the media is suggested to be split into two different kind of files, i.e. metadata and acoustic labels. Audio, metadata and annotation files should follow the following file structure
+```md
+root_folder
+├── project_1
+│   ├── media
+|   │   ├── audio_file_1.wav
+|   │   ├── audio_file_2.wav
+|   │   ├── audio_file_3.flac
+|   │   └── audio_file_4.mp3
+│   ├── meta
+|   │   ├── meta_0012.txt
+|   │   └── meta_0014.csv
+│   ├── annotation
+|   │   ├── annotation_1.csv
+|   │   └── annotation_0235.csv
+├── project_2
+│   ├── media
+|   │   ├── audio_file_1.wav
+|   │   ├── audio_file_2.wav
+|   │   ├── audio_file_15.wav
+|   │   └── audio_file_4.mp3
+│   ├── meta
+|   │   ├── meta_1242.txt
+|   │   └── meta_0254.csv
+│   ├── annotation
+|   │   ├── annotation_4.csv
+|   │   └── annotation_as13.csv
+```
+While sharing the data, it is recommended that each cloud upload be limited to less than 100Mb size and should contain all meta/annotation/media files being referenced within. This can be done by structuring data into separate `projects` with all three type of file self contained within it and making sure that the zipped size of a project is not greater that 100Mb.
+
 ## Media Metadata:
-A metadata file name must start with `meta` (eg. `meta_20jan25.csv`) and contain information about the recording event(s). There can be one or more metadata files describing any number of media files. 
+A metadata file name must start with `meta` (eg. `meta_20jan25.csv`) and contain information about the recording event(s). `csv`, `tsv`, `xls`, `xlsx` formats are accepted. There can be one or more metadata files describing any number of media files. 
 
 A meta data file should have the following keys/columns:
 | Column Name              |Mandatory| Description |
@@ -35,7 +64,7 @@ A meta data file should have the following keys/columns:
 | `is_annotated`           | Yes	 | Yes/No based on whether the file has accompanying acoustic annotations |
 
 ## Acoustic Annotations:
-An annotation file name must start with `annotation` (eg. `annotation_rec123_20jan25_morning.csv`) and contains acoustic labels identifying specific calls.
+An annotation file name must start with `annotation` (eg. `annotation_rec123_20jan25_morning.csv`) and contains acoustic labels identifying specific calls. `csv`, `tsv`, `xls`, `xlsx` formats are accepted. 
 
 A single file can contain information about multiple media files and should have the following keys/columns:
 | Column Name              |Mandatory| Description |
