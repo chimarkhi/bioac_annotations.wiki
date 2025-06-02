@@ -14,6 +14,7 @@ Data owners are allowed to choose from the following options while uploading the
 An owner can choose any combination of the above options to categorize their media during the upload process. Data engineering pipeline integrating LLM apis will be used to restructure `Type B` and `Type C`  annotations to IEN's data model. For the uploaded data to be useful `Type A` uploads are preferred, so the group will create training docs and videos to educate the contributors. 
 
 # IEN Annotation Standard
+## Folder Structure
 Primary and metadata information of the media is suggested to be split into two different kind of files, i.e. metadata and acoustic labels. Audio, metadata and annotation files should follow the following file structure
 ```md
 root_folder
@@ -42,7 +43,7 @@ root_folder
 |   │   ├── annotation_4.csv
 |   │   └── annotation_as13.csv
 ```
-While sharing the data, it is recommended that each cloud upload be limited to less than 100Mb size and should contain all meta/annotation/media files being referenced within. This can be done by structuring data into separate `projects` with all three type of file self contained within it and making sure that the zipped size of a project is not greater that 100Mb.
+While sharing the data, it is recommended that each cloud upload be limited to less than 10Mb size and should contain all meta/annotation/media files being referenced within. This can be done by structuring data into separate `projects` with all three type of file self contained within it and making sure that the zipped size of a project is not greater that 10Mb.
 
 ## Media Metadata:
 A metadata file name must start with `meta` (eg. `meta_20jan25.csv`) and contain information about the recording event(s). `csv`, `tsv`, `xls`, `xlsx` formats are accepted. There can be one or more metadata files describing any number of media files. 
