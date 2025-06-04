@@ -15,7 +15,7 @@ An owner can choose any combination of the above options to categorize their med
 
 # IEN Annotation Standard
 ## Folder Structure
-Primary and metadata information of the media is suggested to be split into two different kind of files, i.e. metadata and acoustic labels. Audio, metadata and annotation files should follow the following file structure
+Primary and metadata information of the media is suggested to be split into two different kind of files, i.e. metadata and acoustic labels. Audio, metadata and annotation files should follow the following file structure. An example of the project structure is example_project[https://github.com/chimarkhi/bioac_annotations/tree/main/Examples/projects/example_project]
 ```md
 root_folder
 ├── project_1
