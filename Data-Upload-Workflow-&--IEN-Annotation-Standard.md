@@ -49,20 +49,20 @@ While sharing the data, it is recommended that each cloud upload be limited to l
 A metadata file name must start with `meta` (eg. `meta_20jan25.csv`) and contain information about the recording event(s). `csv`, `tsv`, `xls`, `xlsx` formats are accepted. There can be one or more metadata files describing any number of media files. 
 
 A meta data file should have the following keys/columns:
-| Column Name              |Mandatory| Description |
-|--------------------------|---------|-------------|
-| `media_file`             | Yes 	 | __unique name__ of the media file |
-| `media_url`              | No 	 | downloadable url, if the media is uploaded on an open access platform |
-| `lat`                    | Yes 	 | recording location latitude eg. 40.7812 |
-| `long`                   | Yes 	 | recording longitude eg. 71.52352 |
-| `recording_datetime`     | Yes 	 | datetime of recording in [ISO_8601](https://en.wikipedia.org/wiki/ISO_8601) format, eg. '2024-11-20T10:23:00+5:30`|
-| `location_name`          | No 	 | free text location name |
-| `media_description`      | No		 | description of the recording event |
-| `recording_type`         | No  	 | PAM/focal recording |
-| `sampling_interval`      | No	         | free text description of sampling rate |
-| `data_owner`             | Yes	 | name of the contributor/data-owner|
-| `notes`                  | No	         | location/event/climate information in free text or json |
-| `is_annotated`           | Yes	 | Yes/No based on whether the file has accompanying acoustic annotations |
+|Column Name 		   		| Internal Name         |Mandatory	| Description |
+|---------------------------|-----------------------|-----------|-------------|
+|Media File Name/Media URL	| `media_file_url`      | Yes 	 	| __unique name__ of the media file or downloadable url, if the media is uploaded on an open access platform |
+|Location 					| `location`            | Yes 	 	| recording location geo-coords (latitude, longitude) eg. (40.7812, 71.2552) |
+|Recording Datetime 		| `recording_datetime`  | Yes 	 	| datetime of recording in [ISO_8601](https://en.wikipedia.org/wiki/ISO_8601) format, eg. '2024-11-20T10:23:00+5:30`|
+|Authors 					| `authors`				| Yes	 	| name of the contributor/data-owner|
+|Data License 				| `license`           	| Yes	 	| One of the data licensing options described [here](https://indiabiodiversity.org/page/4250212) |
+|Location Name 				| `location_name`       | No 	 	| free text location name |
+|Recording Type				| `recording_type`      | No  	 	| PAM/focal recording |
+|Channels					| `channels`         	| No  	 	| # Channels in acoustic file |
+|Is Annotated? 				| `is_annotated`        | Yes	 	| Yes/No based on whether the file has accompanying acoustic annotations |
+|Sampling Interval 			| `sampling_interval`   | No	 	| free text description of sampling rate (eg. 10mins every hour)|
+|Recording Event Description| `event_description`   | No		| description of the recording event |
+|Notes 						| `notes`               | No	 	| location/event/climate information in free text or json |
 
 ## Acoustic Annotations:
 An annotation file name must start with `annotation` (eg. `annotation_rec123_20jan25_morning.csv`) and contains acoustic labels identifying specific calls. `csv`, `tsv`, `xls`, `xlsx` formats are accepted. 
