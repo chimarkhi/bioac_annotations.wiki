@@ -44,13 +44,13 @@ The meta data sheet should have the following keys/columns and detailed descript
 The annotations sheet contains acoustic labels identifying specific calls. 
 
 A single file can contain information about multiple media files and should have the following keys/columns:
-| Column Name              |Mandatory| Description |
-|--------------------------|---------|-------------|
-| `media_file`             | Yes  | __unique name__ of the media file |
-| `Begin Time (s)`         | Yes  | Start time of selection in seconds |
-| `End Time (s)`           | Yes  | End time of selection in seconds |
-| `LowFreq (kHz)`          | No	  | Lower frequency bound of selection |
-| `HighFreq (kHz)`         | No	  | Upper frequency bound |
-| `Common Name`            | Yes  | List of identified species common names separated with `\|`  |
-| `Species ID`             | No   | List of identified species scientific names separated with `\|`  |
-| `Notes`                  | Yes  | Elaborate free text notes on species, behavior, call type, etc.|
+|Column Name 		   		| Column Name              |Mandatory| Description |
+|---------------------------|--------------------------|---------|-------------|
+|Media File Name/Media URL	| `media_file`             | Yes  | One of the media files from Meta sheet |
+|Start Time (s)				| `start_time`         	   | Yes  | Start time of selection in seconds |
+|End Time (s) 				| `end_time`        	   | Yes  | End time of selection in seconds |
+|Min Frequency (kHz) 		| `min_freq`		       | No	  | Lower frequency bound of selection |
+|Max Frequency (kHz) 		| `max_freq`      		   | No	  | Upper frequency bound |
+|Common Name 				| `common_name`            | Yes  | List of identified species common names separated with `\|`  |
+|Species ID					| `species_id`             | No   | List of identified species scientific names separated with `\|`  |
+|Notes						| `Notes`                  | Yes  | Elaborate free text notes on species, behavior, call type, etc.|
