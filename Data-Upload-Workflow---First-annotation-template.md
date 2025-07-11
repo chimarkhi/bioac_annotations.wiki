@@ -1,7 +1,7 @@
-This Wiki describes the folder structure and data format of zip files to be uploaded in the shared google Google form. An example zip file along with data template can be found (here)[https://drive.google.com/file/d/1W6YC2FhOr6Ps6owmeNTUBbTU83x-XQUp/view?usp=drive_link]. 
+This Wiki describes the folder structure and data format of zip files to be uploaded in the shared google Google form. An example zip file along with data template can be found [here](https://drive.google.com/file/d/1W6YC2FhOr6Ps6owmeNTUBbTU83x-XQUp/view?usp=drive_link). 
 
 ## Folder Structure
-Primary labels and metadata information of the media is split into two different sheets of a single excel workbook, i.e. metadata and annotations. The workbook and media files should follow a file structure described below. An example of such a structure is (example_project)[https://github.com/chimarkhi/bioac_annotations/tree/main/Examples/projects/example_project]
+Primary labels and metadata information of the media is split into two different sheets of a single excel workbook, i.e. metadata and annotations. The workbook and media files should follow a file structure described below. An example of such a structure is [example_project](https://github.com/chimarkhi/bioac_annotations/tree/main/Examples/projects/example_project)
 ```md
 my_acoustics_data
 ├── project_1
@@ -21,7 +21,7 @@ my_acoustics_data
 While sharing the data, it is recommended that each cloud upload be limited to less than 100Mb size. This can be done by structuring data into separate `projects` with both media and meta_annotations*.xlsx contained within it and making sure that the zipped size of a project is not greater that 100Mb. Any number of xlsx files are allowed within a project folder and each file can contain labels for any number of media files of the project. Contributors should ensure that all media files referenced by an xlsx are contained within its same folder.
 
 ## Metadata and Annotations:
-This file contains all contextual information along with acoustics labels for the identified species. It's name must start with `meta` (eg. `meta_annotation20jan25.xlsx`) and data be structured according to provided downloadable (template)[https://docs.google.com/spreadsheets/d/1jmd-5-1fTi4791vykwK3cSiwLKpOl3MV/edit?usp=drive_link&ouid=101383474350277382827&rtpof=true&sd=true]. This file is also uploaded inside this repository's (Examples folder)[https://github.com/chimarkhi/bioac_annotations/blob/main/Examples/projects/example_project/meta_annotation_template.xlsx]. Each project folder should contain atleast one of such xlsx files each of which may describe any number of project's media files. 
+This file contains all contextual information along with acoustics labels for the identified species. It's name must start with `meta` (eg. `meta_annotation20jan25.xlsx`) and data be structured according to provided downloadable [template](https://docs.google.com/spreadsheets/d/1jmd-5-1fTi4791vykwK3cSiwLKpOl3MV/edit?usp=drive_link&ouid=101383474350277382827&rtpof=true&sd=true). This file is also uploaded inside this repository's [Examples folder](https://github.com/chimarkhi/bioac_annotations/blob/main/Examples/projects/example_project/meta_annotation_template.xlsx). Each project folder should contain atleast one of such xlsx files each of which may describe any number of project's media files. 
 
 ### Meta sheet
 The meta data sheet should have the following keys/columns and detailed description and guidance on filling the columns can be found in the `Guide` sheet of the template xlsx.
