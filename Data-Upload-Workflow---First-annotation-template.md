@@ -1,4 +1,4 @@
-This Wiki describes the folder structure and data format of zip files to be uploaded in the shared google Google form. An example zip file along with data template can be found [here](https://drive.google.com/file/d/1W6YC2FhOr6Ps6owmeNTUBbTU83x-XQUp/view?usp=drive_link). 
+This Wiki describes the folder structure and data format of zip files to be uploaded in the shared [Google form](https://forms.gle/NSouyzb8VADuMyt47). Example zip files, for the two submission data types, along with data template can be found [here](https://drive.google.com/file/d/1W6YC2FhOr6Ps6owmeNTUBbTU83x-XQUp/view?usp=drive_link). 
 
 ## Folder Structure
 Primary labels and metadata information of the media is split into two different sheets of a single excel workbook, i.e. metadata and annotations. The workbook and media files should follow a file structure described below. An example of such a structure is [example_project](https://github.com/chimarkhi/bioac_annotations/tree/main/Examples/projects/example_project)
