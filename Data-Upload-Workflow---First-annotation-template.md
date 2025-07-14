@@ -1,4 +1,14 @@
-This Wiki describes the folder structure and data format of zip files to be uploaded in the shared [Google form](https://forms.gle/NSouyzb8VADuMyt47). As per the form, authors may submit their acoustic recordings with either **Strong** (`Type A`) or **Weak** (`Type B`) labels. While Example zip files, for the two submission data types, along with data template can be found [here](https://drive.google.com/file/d/1W6YC2FhOr6Ps6owmeNTUBbTU83x-XQUp/view?usp=drive_link). 
+This Wiki describes the folder structure and data format of zip files to be uploaded in the shared [Google form](https://forms.gle/NSouyzb8VADuMyt47). As per the form, authors may submit their acoustic recordings with either **Strong** (`Type A`) or **Weak** (`Type B`) labels. 
+
+`Type A` or Strong Labels: This is the preferred format for annotated acoustic data. This usually refers to 
+1.  *Bounding box type annotations*: includes `Start time`, `End time`, `Low frequency`, `High frequency` drawn around the vocalization of an organism or event. Please refer following tutorial for annotations with Raven: [IEN-Raven-annotation-tutorial](https://docs.google.com/document/u/0/d/1p4iQ9D9blQLKgL8_gYnaJywzteBiC8GTV60MW7cWIPY/edit)
+2. *Segment type annotation*: includes only start time and end time marked over the timeline of the vocalization eg. labels created through Audacity software
+
+
+`Type B` or Weak Labels: You have an acoustic recording that contains the identified organism, but you are not exactly sure when in this recording that vocalization occurs or if you are unsure of the date/location of recording. For example, if you have a 1-minute recording of Gryllodes sigillatus (Tropical House Cricket), but you don’t know where in that recording it appears, this can be considered as Type B or Weak Labels.
+
+
+Example zip files for the two data types along with data template, can be found in this repo's [Examples/Projects/](https://github.com/chimarkhi/bioac_annotations/tree/main/Examples/projects) path.
 
 ## Folder Structure
 Primary labels and metadata information of the media is split into two different sheets of a single excel workbook, i.e. metadata and annotations. The workbook and media files should follow a file structure described below. An example of such a structure is [example_project](https://github.com/chimarkhi/bioac_annotations/tree/main/Examples/projects/example_project)
